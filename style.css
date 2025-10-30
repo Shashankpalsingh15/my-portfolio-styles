@@ -1,0 +1,158 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+@font-face{
+    font-family: helvetica-light;
+    src:url(./HelveticaNeue-Light.otf)
+}
+
+@font-face{
+    font-family: helvetica-bold;
+    src:url(./HelveticaNeue-Bold.otf)
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+.header-container {
+    background-color: #012e51;
+    padding: 60px;
+    color: white;
+    text-align: center;
+}
+
+.heading {
+    font-size: 40px;
+    text-transform: uppercase;
+    font-family: helvetica-bold;
+}
+
+.header-subheading {
+    font-weight: 100;
+    font-style: italic;
+    font-size: 20px;
+    padding: 15px;
+    font-family: helvetica-light;
+}
+
+.aboutme-section {
+     padding: 20px 20px;
+    text-align: center;
+    background-color: #fff;
+    width: 90%;
+    margin: 0 auto;
+    border-radius: 5px;
+    margin: 20px 70px;
+}
+
+.aboutme-section-heading {
+    padding: 20px 20px 10px 20px;
+    font-weight: 600;
+    font-size: 22px;
+    padding: 20px;
+    text-transform: uppercase;
+    font-family: helvetica-bold;
+}
+
+.aboutme-section-subheading {
+    font-weight: 10;
+    font-size: 18px;
+    font-family: helvetica-light;
+}
+
+.section-container {
+    background-color: aliceblue;
+    padding: 30px 0;
+}
+
+.education-section {
+    padding: 20px 20px;
+    text-align: center;
+    background-color: #c7eaf4;
+    width: 90%;
+    margin: 0 auto;
+    border-radius: 5px;
+    margin: 20px 70px;
+    font-family: helvetica-light;
+}
+
+.eduction-subheading {
+    background-color: #fff;
+    padding: 10px 10px;
+    margin: 10px auto;
+    border-radius: 5px;
+    width: 60%;
+    font-weight: 100;
+    font-family: helvetica-light;
+}
+
+.skills-section {
+    padding: 20px 20px;
+    text-align: center;
+    background-color: #e8eba6;
+    width: 90%;
+    margin: 0 auto;
+    border-radius: 5px;
+    margin: 20px 70px;
+}
+
+.skill-subheading {
+    background-color: #fff;
+    padding: 10px 10px;
+    margin: 10px auto;
+    border-radius: 5px;
+    width: 60%;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-family: helvetica-light;
+}
+
+.project-section {
+    padding: 20px 20px;
+    text-align: center;
+    background-color: #d0d7f5;
+    width: 90%;
+    margin: 0 auto;
+    border-radius: 5px;
+    margin: 20px 70px;
+}
+
+.project-subheading{
+       background-color: #fff;
+    padding: 10px 10px;
+    margin: 10px auto;
+    border-radius: 5px;
+    width: 60%;
+    font-weight: 100;
+       font-style: italic;
+       font-family: helvetica-light;
+}
+
+.contactme-section{
+    padding: 20px 20px;
+    text-align: center;
+    background-color: #d1f4f3;
+    width: 90%;
+    margin: 0 auto;
+    border-radius: 5px;
+    margin: 20px 70px;
+}
+
+.footer{
+    background-color: #012e51;
+    color:#fff;
+    text-align: center;
+}
+
+.footer-text{
+    font-size: 12px;
+    font-weight: 100;
+    text-align: center;
+    padding:20px;
+}
